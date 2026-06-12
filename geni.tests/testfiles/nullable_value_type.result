@@ -1,0 +1,8 @@
+public class NullableValueType
+{
+    [System.Text.Json.Serialization.JsonPropertyNameAttribute("message")]
+    public required int? Message { get; init; }
+
+    [System.Text.Json.Serialization.JsonPropertyNameAttribute("message_two")]
+    public int? MessageTwo { get; init; }
+}

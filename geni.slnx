@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="geni.tests/geni.tests.csproj" />
+  <Project Path="geni/geni.csproj" />
+</Solution>

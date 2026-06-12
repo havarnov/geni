@@ -1,0 +1,6 @@
+public class NullableRefType
+{
+    [System.Text.Json.Serialization.JsonPropertyNameAttribute("message")]
+    [System.ComponentModel.DataAnnotations.MinLengthAttribute(1)]
+    public required string? Message { get; init; }
+}

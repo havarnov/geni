@@ -1,0 +1,11 @@
+public class B
+{
+    [System.Text.Json.Serialization.JsonPropertyNameAttribute("a")]
+    public A? A { get; init; }
+}
+
+public class A
+{
+    [System.Text.Json.Serialization.JsonPropertyNameAttribute("b")]
+    public B? B { get; init; }
+}

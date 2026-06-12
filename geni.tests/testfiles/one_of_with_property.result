@@ -1,0 +1,19 @@
+public class A : Wrapper
+{
+    [System.Text.Json.Serialization.JsonPropertyNameAttribute("value")]
+    public int? Value { get; init; }
+}
+
+public class B : Wrapper
+{
+    [System.Text.Json.Serialization.JsonPropertyNameAttribute("value")]
+    public int? Value { get; init; }
+}
+
+[System.Text.Json.Serialization.JsonDerivedTypeAttribute(typeof(A), typeDiscriminator: "A")]
+[System.Text.Json.Serialization.JsonDerivedTypeAttribute(typeof(B), typeDiscriminator: "B")]
+public class Wrapper
+{
+    [System.Text.Json.Serialization.JsonPropertyNameAttribute("message")]
+    public string? Message { get; init; }
+}
